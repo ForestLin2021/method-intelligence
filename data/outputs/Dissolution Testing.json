@@ -1,0 +1,131 @@
+{
+  "documentTitle": "Dissolution Testing of Solid Dosage Units",
+  "documentNumber": null,
+  "version": null,
+  "equipmentRequirements": [
+    {
+      "name": "Dissolution apparatus",
+      "specification": "Must meet monograph requirements for apparatus height and shaft centering; operated at specified rate with rotating basket or blade",
+      "quantity": "1"
+    },
+    {
+      "name": "Dissolution vessel",
+      "specification": "Filled with stated volume of dissolution media",
+      "quantity": "1"
+    },
+    {
+      "name": "Balance",
+      "specification": "Laboratory balance; must be calibrated and verified prior to use",
+      "quantity": "1"
+    },
+    {
+      "name": "Thermometer",
+      "specification": "Used to confirm vessels are within allowable operating temperature",
+      "quantity": "1"
+    },
+    {
+      "name": "Filter",
+      "specification": "Suitable filter; discard first few mL of sample through the filter",
+      "quantity": "1"
+    },
+    {
+      "name": "Analytical instrumentation",
+      "specification": "Must be confirmed acceptable via system suitability criteria prior to use",
+      "quantity": "1"
+    },
+    {
+      "name": "Suitable container",
+      "specification": "For collecting filtered sample",
+      "quantity": "1"
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Dissolution media",
+      "quantity": "stated volume",
+      "unit": null,
+      "specification": "Equilibrated to testing temperature of 37.0C 0.5C"
+    },
+    {
+      "name": "Dosage unit",
+      "quantity": "1",
+      "unit": "unit",
+      "specification": "Solid dosage unit; weighed individually for informational purposes"
+    },
+    {
+      "name": "Standard solutions",
+      "quantity": null,
+      "unit": null,
+      "specification": "Known concentrations used for comparison against sample response"
+    },
+    {
+      "name": "Check standard",
+      "quantity": null,
+      "unit": null,
+      "specification": "Must agree with standard within a known acceptable tolerance"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Confirm that the apparatus used for testing meets the monograph requirements for apparatus height and shaft centering confirmation.",
+      "notes": null
+    },
+    {
+      "stepNumber": "2",
+      "description": "Place the stated volume of dissolution media into the vessel for the given apparatus to the specified volume and allow the media to equilibrate to the testing temperature of 37.0C 0.5C.",
+      "notes": null
+    },
+    {
+      "stepNumber": "3",
+      "description": "Weigh out the individual dosage units on a balance for informational purposes.",
+      "notes": "Laboratory balances need to be calibrated and verified prior to use."
+    },
+    {
+      "stepNumber": "4",
+      "description": "Once the media is at the given temperature, confirm that all vessels are within the allowable operating temperature by means of a thermometer.",
+      "notes": null
+    },
+    {
+      "stepNumber": "5",
+      "description": "Place 1 dosage unit in the apparatus, taking care to exclude air bubbles from the surface of the dosage unit, and immediately operate the apparatus at the specified rate.",
+      "notes": null
+    },
+    {
+      "stepNumber": "6",
+      "description": "Within the time interval specified, withdraw a specimen from a zone midway between the surface of the dissolution medium and the top of the rotating basket or blade, not less than 1 cm from the vessel wall.",
+      "notes": null
+    },
+    {
+      "stepNumber": "7",
+      "description": "Reconfirm the temperature of the vessels after the sampling of the specimen, and filter the extracted sample into a suitable container ensuring to discard the first few mL of the sample through the filter.",
+      "notes": null
+    },
+    {
+      "stepNumber": "8",
+      "description": "Confirm the analytical instrumentation is acceptable prior to use by determining system suitability criteria: standard and check standard must agree with each other within a known acceptable tolerance; standard must be injected multiple times to determine system integrity and must be within a known acceptable tolerance; standard on the entire run must be within a known tolerance.",
+      "notes": "Confer with the individual monograph for the specific testing requirements that pertain to the compound being analyzed."
+    },
+    {
+      "stepNumber": "9",
+      "description": "Analyze the filtered sample against standard solutions of known concentrations by utilizing analytical techniques that compare the sample's response to that of a known standard.",
+      "notes": null
+    },
+    {
+      "stepNumber": "10",
+      "description": "Once confirmed, analyze and quantify the samples for label claim using the specified equation.",
+      "notes": null
+    },
+    {
+      "stepNumber": "11",
+      "description": "Evaluate the final results against the Q value specified in the monograph, which must meet the specified criteria to be deemed acceptable for dissolution testing.",
+      "notes": null
+    }
+  ],
+  "safetyNotes": null,
+  "references": [
+    "Individual monograph for specific testing requirements pertaining to the compound being analyzed",
+    "Monograph apparatus requirements for apparatus height and shaft centering",
+    "Monograph Q value criteria"
+  ]
+}

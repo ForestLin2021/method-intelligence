@@ -1,0 +1,52 @@
+{
+  "documentTitle": "Data Collection Process for Qualitative and Quantitative Measurement of Active Pharmaceutical Ingredient in Solid Dosage Unit",
+  "documentNumber": null,
+  "version": null,
+  "equipmentRequirements": [
+    {
+      "name": "HPLC Chromatography System",
+      "specification": "Used for end analysis of sample",
+      "quantity": "1"
+    },
+    {
+      "name": "Laboratory Balance",
+      "specification": "Must be calibrated and verified prior to use",
+      "quantity": "1"
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Sample Diluent",
+      "quantity": null,
+      "unit": null,
+      "specification": "Refer to product specific SOP for sample diluents"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Sample Preparation: The data collection process within the eMethod will describe the documentation required for sample preparation prior to the end analysis by HPLC Chromatography. A composite sample will be weighed out and sub samples will be taken from the composite, and diluted and filtered if needed. Refer to your product specific SOP for any necessary sample weights, sample diluents and sample conditioning.",
+      "notes": "Laboratory balances need to be calibrated and verified prior to use."
+    },
+    {
+      "stepNumber": "2",
+      "description": "Sample Analysis: The analyst will determine the sample content and label claim for the given sample from the HPLC chromatography analysis on the sample. From this determination, the test will evaluate the potency of the sample being analyzed and it will evaluate the result against the specific product specification.",
+      "notes": null
+    },
+    {
+      "stepNumber": "3",
+      "description": "System Suitability and Sample Results: System Suitability required testing, such as tailing factor, resolution, precision, etc., and associated specifications will be captured. In addition, information about the standards, and any required solutions prepared prior to this analysis will be captured to insure no expired materials were used in the analysis. The method will perform calculations for standard precision (both initial and across the run) as well as standard agreement. If required, Theoretical Plates, Resolution and Capacity Factor results will be captured from a specific analytical report identified by the specific product method. Sample results (average, minimum and maximum for potency and relative standard deviation) are calculated in the method. Area Counts (HPLC Analysis) will be captured from the appropriate network report and used in the calculations. The results as determined in the method will be used to determine if the product is in line with the product specification.",
+      "notes": null
+    },
+    {
+      "stepNumber": "4",
+      "description": "Reporting: For this test, the following results will be sent back to Sample Management: sample result, sample percent label claim, minimum, maximum and average sample content and percent label claim.",
+      "notes": null
+    }
+  ],
+  "safetyNotes": null,
+  "references": [
+    "Product specific SOP for sample weights, sample diluents and sample conditioning",
+    "Specific product method for analytical report identification"
+  ]
+}

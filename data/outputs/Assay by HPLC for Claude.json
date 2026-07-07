@@ -1,0 +1,206 @@
+{
+  "documentTitle": "Assay/Potency Testing by HPLC Chromatography for Solid Dosage Unit",
+  "documentNumber": null,
+  "version": null,
+  "equipmentRequirements": [
+    {
+      "name": "Balance",
+      "specification": "Must be verified for use prior to weighing",
+      "quantity": "1"
+    },
+    {
+      "name": "HPLC System",
+      "specification": "HPLC chromatography with detector; column, mobile phase, temperature, flow rate, injection volume and run time per product method",
+      "quantity": "1"
+    },
+    {
+      "name": "HPLC Column",
+      "specification": "Per product-specific HPLC Column Description",
+      "quantity": "1"
+    },
+    {
+      "name": "Sample Filter",
+      "specification": "Used if Sample Filtration Required is True; per product method",
+      "quantity": "1"
+    },
+    {
+      "name": "Sample Conditioning Technique Equipment",
+      "specification": "Used if Sample Conditioning Required is True; per product method",
+      "quantity": "1"
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Pseudozone (solid dosage units)",
+      "quantity": "100",
+      "unit": "Dosage Strength",
+      "specification": "Product Code Pseudo123; composite sample of dosage units weighed and sub-sampled"
+    },
+    {
+      "name": "Sample Diluent",
+      "quantity": null,
+      "unit": null,
+      "specification": "Per product-specific SOP; must not be expired"
+    },
+    {
+      "name": "Mobile Phase",
+      "quantity": null,
+      "unit": null,
+      "specification": "Per product HPLC Mobile Phase; expiration date recorded"
+    },
+    {
+      "name": "Standard Solution (Primary Standard)",
+      "quantity": null,
+      "unit": "mg per mL",
+      "specification": "Pseudosone Potency Standard; concentration recorded"
+    },
+    {
+      "name": "Check Standard Solution",
+      "quantity": null,
+      "unit": "mg per mL",
+      "specification": "Concentration recorded; used for standard agreement calculation"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Sample Preparation: Document sample preparation prior to HPLC analysis. Weigh a composite sample and take sub samples from the composite, diluting and filtering if needed. Refer to product specific SOP for necessary sample weights, sample diluents and sample conditioning.",
+      "notes": "Includes header selections: Testing Date, Product Name, Test Name, Product Code, Current SOP, Dosage Strength, and display of Assay testing criteria."
+    },
+    {
+      "stepNumber": "1.1",
+      "description": "Record that the Balance has been verified for use.",
+      "notes": "Balance Verified"
+    },
+    {
+      "stepNumber": "1.2",
+      "description": "Collect weight of dosage units in g and calculate the average weight (Avg Dosage Unit Wt = Composite Weight / Composite Dosage Units).",
+      "notes": "Composite Weight from Balance; Avg Dosage Unit Wt formatted F3.4"
+    },
+    {
+      "stepNumber": "1.3",
+      "description": "Collect sample (Smpl) weight used in g including Tare Weight, Target Gross Weight, Gross Weight, and Net Weight per replicate.",
+      "notes": "LIMIT: Net Wt must be within Avg Dosage Unit Wt +/-10% : 'Out of tolerance'"
+    },
+    {
+      "stepNumber": "1.4",
+      "description": "Collect the Sample Diluent information (Smpl Diluent ID, Initial Sample Volume, Sample Diluent).",
+      "notes": null
+    },
+    {
+      "stepNumber": "1.5",
+      "description": "Record the Sample Conditioning equipment ID and technique.",
+      "notes": "ACTIVATE only if Sample Conditioning Required = True"
+    },
+    {
+      "stepNumber": "1.6",
+      "description": "Capture the filter ID.",
+      "notes": "ACTIVATE only if Sample Filtration Required = True"
+    },
+    {
+      "stepNumber": "1.7",
+      "description": "Dilute the sample accordingly (Sample Dilution Aliquot and Sample Dilution Volume).",
+      "notes": "ACTIVATE only if Sample Dilution Required = True"
+    },
+    {
+      "stepNumber": "2",
+      "description": "Sample Analysis: Determine sample content and label claim from HPLC chromatography analysis, evaluate potency and compare result against the product specification.",
+      "notes": "Includes System Suitability and Sample Results, and Reporting of sample result, sample percent label claim, and min/max/average sample content and percent label claim to Sample Management."
+    },
+    {
+      "stepNumber": "2.1",
+      "description": "Display the sample analysis criteria (raw data name, standard counts, thresholds for precision, agreement, tailing factor, theoretical plates, resolution, capacity factor, specifications, HPLC column/mobile phase/temperature/flow/wavelength/injection/run time).",
+      "notes": null
+    },
+    {
+      "stepNumber": "2.2",
+      "description": "Record the HPLC Column ID and the ID and expiration date for the Mobile Phase.",
+      "notes": null
+    },
+    {
+      "stepNumber": "2.3",
+      "description": "Record the chromatography analysis criteria (actual column temperature, flow rate, detector wavelength, injection volume, run time).",
+      "notes": "LIMIT checks: Actual Wavelength must equal Detector Wavelength ('Wrong Wavelength'); Actual Injection Vol must equal HPLC Injection Vol ('Wrong Injection Volume')"
+    },
+    {
+      "stepNumber": "2.4",
+      "description": "Document the primary standard concentration and the check standard concentration.",
+      "notes": "Std Soln Name selectable as Not Applicable or Pseudosone Potency Standard"
+    },
+    {
+      "stepNumber": "2.5",
+      "description": "Select the Standard and Check Standard Names from the sample analysis reports.",
+      "notes": null
+    },
+    {
+      "stepNumber": "2.6",
+      "description": "Capture the total number of standard 1 injections.",
+      "notes": "ITEMCOUNT of Total Std Inj Count"
+    },
+    {
+      "stepNumber": "2.7",
+      "description": "Record the measurement of the standard 1 data values and determine standard precision required for system suitability (average, standard deviation, RSD).",
+      "notes": "LIMIT: RSD SS Std Precision <= Std Precision Threshold : 'Standard Precision has Failed Requirements!'"
+    },
+    {
+      "stepNumber": "2.8",
+      "description": "Record the measurement of the standard 1 data values and determine standard precision for the entire analysis (average, standard deviation, RSD).",
+      "notes": "LIMIT: RSD Std Precision <= Std Precision Threshold : 'Standard Precision has Failed Requirements!'"
+    },
+    {
+      "stepNumber": "2.9",
+      "description": "Calculate the standard agreement for the run.",
+      "notes": "LIMIT: Std Agreement <= Std Agreement Tolerance : 'Standard Agreement Fails Suitability Criteria!'"
+    },
+    {
+      "stepNumber": "2.10",
+      "description": "Capture the theoretical plate result from the sample report.",
+      "notes": "ACTIVATE if Theoretical Plates Threshold <> Not Applicable; LIMIT: Plates >= Theoretical Plates Threshold : 'Theoretical Plates Fails Specifications!'"
+    },
+    {
+      "stepNumber": "2.11",
+      "description": "Capture the tailing factor from the sample report.",
+      "notes": "ACTIVATE if Tailing Factor Threshold <> Not Applicable; LIMIT: Tailing Factor <= Tailing Factor Threshold : 'Tailing Factor Fails Specifications!'"
+    },
+    {
+      "stepNumber": "2.12",
+      "description": "Capture the resolution from the sample report.",
+      "notes": "ACTIVATE if Resolution Threshold <> Not Applicable; LIMIT: Resolution >= Resolution Threshold : 'Resolution Fails Specifications!'"
+    },
+    {
+      "stepNumber": "2.13",
+      "description": "Capture the capacity from the sample report.",
+      "notes": "ACTIVATE if Capacity Factor Threshold <> Not Applicable; LIMIT: Capacity >= Capacity Factor Threshold : 'Capacity Fails Specifications!'"
+    },
+    {
+      "stepNumber": "2.14",
+      "description": "Document the system suitability status (Passes or Fails).",
+      "notes": "LIMIT: SS Status = 'Passes' : 'System Suitability has failed specifications!'"
+    },
+    {
+      "stepNumber": "2.15",
+      "description": "Collect the sample result data from the instrument report, calculate Sample Result, Sample Pct LC, and min/max/average results, and document the Assay by HPLC Disposition.",
+      "notes": "LIMIT checks: Sample Result and Avg Sample Result within Lower/Upper Specification ('Results Out of Specification'); Sample Pct LC and Avg Sample Pct LC within Lower/Upper Specification LC"
+    },
+    {
+      "stepNumber": "2.16",
+      "description": "Record the HPLC ID result (Sample RT, Standard RT) and ID by HPLC Disposition.",
+      "notes": "ACTIVATE only if Identification Required = True; disposition Conforms or Does Not Conform"
+    },
+    {
+      "stepNumber": "2.17",
+      "description": "Record if an Investigation Report is pending (Yes or No).",
+      "notes": "Default No"
+    },
+    {
+      "stepNumber": "2.18",
+      "description": "Record the Investigation Report Number.",
+      "notes": "ACTIVATE only if Invest Pending = Yes"
+    }
+  ],
+  "safetyNotes": null,
+  "references": [
+    "Product specific SOP (for sample weights, sample diluents and sample conditioning)",
+    "Current SOP (Not Applicable)"
+  ]
+}
