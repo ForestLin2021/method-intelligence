@@ -1,0 +1,106 @@
+{
+  "documentTitle": "Pr\u00e9paration de solution au MSAT",
+  "documentNumber": "IC-YVE-MS-FO-006",
+  "version": "00",
+  "equipmentRequirements": [
+    {
+      "name": "Balance",
+      "specification": "ID: SC-9601, Date d'expiration: 20.07.21",
+      "quantity": "1"
+    },
+    {
+      "name": "Balance",
+      "specification": "ID: SC-9602, Date d'expiration: 20.07.21",
+      "quantity": "1"
+    },
+    {
+      "name": "pH-m\u00e8tre/Conductim\u00e8tre",
+      "specification": "ID: PC-9601, Date d'expiration: 30.06.21",
+      "quantity": "1"
+    },
+    {
+      "name": "Osmom\u00e8tre",
+      "specification": "ID: OM-9601, Date d'expiration: 14.09.21",
+      "quantity": "1"
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "CD OPTICHO AGT",
+      "quantity": "38.6",
+      "unit": "g",
+      "specification": "Ref/code: A11222-05 (Gibco), Lot: 2168135, Exp: 09.2021, Quantit\u00e9 pour 1kg: 19.3 g"
+    },
+    {
+      "name": "GlutaMAX 100X",
+      "quantity": "81.6",
+      "unit": "g",
+      "specification": "Ref/code: 35050-038 (Gibco), Lot: 2241550, Exp: 06.2022, Quantit\u00e9 pour 1kg: 40.8 g"
+    },
+    {
+      "name": "HT supplement",
+      "quantity": "20",
+      "unit": "g",
+      "specification": "Ref/code: 11067-030 (Gibco), Lot: 2225290, Exp: 30.10.2021, Quantit\u00e9 pour 1kg: 10 g"
+    },
+    {
+      "name": "WFI Incyte",
+      "quantity": "2",
+      "unit": "kg",
+      "specification": "QSP 1 kg pour pr\u00e9paration de 1kg, QSP 2 kg pour la pr\u00e9paration"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Pes\u00e9e et pr\u00e9paration des mati\u00e8res",
+      "notes": "Num\u00e9ro de lot: 21-M-006, Solution: CD OPTICHO + 8mM glutamax + 1X HT (SOL-140), Quantit\u00e9 \u00e0 pr\u00e9parer: 2 kg, Date d'expiration: 07/07/2021"
+    },
+    {
+      "stepNumber": "2",
+      "description": "Ajout des mati\u00e8res",
+      "notes": "Effectu\u00e9 - GMI 09.04.21"
+    },
+    {
+      "stepNumber": "3",
+      "description": "Ajout des liquides",
+      "notes": "Effectu\u00e9 - GMI 09.04.21"
+    },
+    {
+      "stepNumber": "4",
+      "description": "Homog\u00e9n\u00e9isation",
+      "notes": "Effectu\u00e9 - GMI 09.04.21"
+    },
+    {
+      "stepNumber": "5",
+      "description": "V\u00e9rification de l'homog\u00e9n\u00e9it\u00e9 de la solution",
+      "notes": "Effectu\u00e9 - GMI 09.04.21"
+    },
+    {
+      "stepNumber": "6",
+      "description": "Analyse pH",
+      "notes": "Sp\u00e9cification: 6,8 \u2013 7,4, Valeur lue: 6,9, C/NC: C"
+    },
+    {
+      "stepNumber": "7",
+      "description": "Analyse Osmolarit\u00e9 (mOsm/kg)",
+      "notes": "Sp\u00e9cification: Environ 296, Valeur lue: 292 (moyenne de 3 valeurs: 291 + 293 + 292 = 292 mOsm/kg), C/NC: C"
+    },
+    {
+      "stepNumber": "8",
+      "description": "Filtration",
+      "notes": "N/A. Filtre: Stericup Quick Release Millipore Express PLUS 0.22\u03bcm PES, 250ml. Conditionnement de la solution: 4 x 500 mL"
+    },
+    {
+      "stepNumber": "9",
+      "description": "Annexer les tickets (protocoles de pes\u00e9e et mesures) dans la zone d\u00e9di\u00e9e",
+      "notes": "Num\u00e9ro de s\u00e9rie: 291113A 21-1-006"
+    }
+  ],
+  "safetyNotes": "Erreur lors de la solubilisation, mati\u00e8re vue utilis\u00e9e et une nouvelle pes\u00e9e a \u00e9t\u00e9 faite.",
+  "references": [
+    "List of media and solution for MGA012 process",
+    "IC-YVE-QA-TE-013 Revision 01",
+    "IC-YVE-MS-FO-006 Revision 00"
+  ]
+}

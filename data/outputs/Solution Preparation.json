@@ -1,0 +1,89 @@
+{
+  "documentTitle": "Preparation of Solutions for Analytical Testing",
+  "documentNumber": null,
+  "version": null,
+  "equipmentRequirements": [
+    {
+      "name": "Laboratory balance",
+      "specification": "Must be calibrated and verified prior to use",
+      "quantity": null
+    },
+    {
+      "name": "pH meter",
+      "specification": "Must be calibrated and verified prior to use",
+      "quantity": null
+    },
+    {
+      "name": "Filter",
+      "specification": "Type and filter ID recorded if required for preparation",
+      "quantity": null
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Primary liquid reagent",
+      "quantity": null,
+      "unit": null,
+      "specification": "Base component to which solid reagent is added"
+    },
+    {
+      "name": "Solid reagent",
+      "quantity": null,
+      "unit": null,
+      "specification": "Added if needed to the primary liquid reagent"
+    },
+    {
+      "name": "Additional liquid reagents",
+      "quantity": null,
+      "unit": null,
+      "specification": "Added to the preparation after solid components"
+    },
+    {
+      "name": "pH adjustment solution",
+      "quantity": null,
+      "unit": null,
+      "specification": "Name and identification number recorded if needed"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Mix liquid components as identified.",
+      "notes": null
+    },
+    {
+      "stepNumber": "2",
+      "description": "Record weights for all solid components required and add to the appropriate vessel.",
+      "notes": null
+    },
+    {
+      "stepNumber": "3",
+      "description": "Record the pH Measurement (if required).",
+      "notes": "pH meter needs to be calibrated and verified prior to use."
+    },
+    {
+      "stepNumber": "3.1",
+      "description": "Verify calibration of pH meter being used and record the target pH, and pH tolerance from the appropriate IM consumable solution record. Calculate the acceptable pH range and record the solutions initial pH value.",
+      "notes": null
+    },
+    {
+      "stepNumber": "3.2",
+      "description": "If needed, record the name and identification number of the pH adjustment solution. Record the final solution pH value.",
+      "notes": "If the initial pH is within acceptable range, the analyst will be asked to calculate the final solution pH value. For this calculation, the initial pH value and the final solution pH value are one in the same. This is only done to keep the field tag name in the LES procedure session consistent for each final pH value."
+    },
+    {
+      "stepNumber": "4",
+      "description": "If required for preparation, record the type of filter being used for the preparation and the appropriate filter id.",
+      "notes": null
+    },
+    {
+      "stepNumber": "5",
+      "description": "Calculate the prepared solution expiration date.",
+      "notes": null
+    }
+  ],
+  "safetyNotes": "Laboratory balances need to be calibrated and verified prior to use. pH meter needs to be calibrated and verified prior to use.",
+  "references": [
+    "IM consumable solution record"
+  ]
+}

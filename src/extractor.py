@@ -4,6 +4,11 @@ extractor.py — LLM-based extraction with Pydantic validation and retry logic.
 
 import json
 import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 from anthropic import Anthropic
 from schemas.method_schema import MethodDocument
 
@@ -22,6 +27,11 @@ Given the following document sections, return a valid JSON object matching this 
 - steps: array of {{stepNumber, description, notes}}
 - safetyNotes: string or null
 - references: array of strings
+
+IMPORTANT — all field values must be strings (or null), never numbers:
+- quantity must be a string e.g. "1", "30", "2" — NOT an integer
+- stepNumber must be a string e.g. "1", "3.1", "3.2" — NOT an integer
+- unit must be a string e.g. "mL", "g" — NOT a number
 
 Document content:
 {document_text}
@@ -69,9 +79,18 @@ if __name__ == "__main__":
         print("Usage: python extractor.py <path_to_doc>")
         sys.exit(1)
 
-    text = doc_to_text(sys.argv[1])
+    input_path = Path(sys.argv[1])
+    text = doc_to_text(str(input_path))
     sections = split_sections(text)
     full_text = "\n\n".join(f"[{k.upper()}]\n{v}" for k, v in sections.items())
 
     result = extract(full_text)
-    print(json.dumps(result.model_dump(), indent=2))
+    output = json.dumps(result.model_dump(), indent=2)
+    print(output)
+
+    # Save to data/outputs/
+    output_dir = input_path.parent.parent / "outputs"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / (input_path.stem + ".json")
+    output_path.write_text(output, encoding="utf-8")
+    print(f"\nSaved to: {output_path}")

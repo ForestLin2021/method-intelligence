@@ -1,0 +1,124 @@
+{
+  "documentTitle": "D\u00e9cong\u00e9lation WCB",
+  "documentNumber": "IC-YVE-MS-FO-015",
+  "version": "00",
+  "equipmentRequirements": [
+    {
+      "name": "Milieu calibre",
+      "specification": "ISAT, Ref/N\u00b0 de lot 21-1-006, Date Exp. 09.09.21, N\u00b0 bouteilles 214, 214",
+      "quantity": "2"
+    },
+    {
+      "name": "Milieu calibre",
+      "specification": "ISAT, Ref/N\u00b0 de lot 21-1-007, Date Exp. 09.09.21, N\u00b0 bouteilles 218",
+      "quantity": "1"
+    },
+    {
+      "name": "Shake flask",
+      "specification": "Theqmo, Ref 15-0225 12.68.591, Date Exp. NA",
+      "quantity": "1"
+    },
+    {
+      "name": "Bain marie",
+      "specification": "Temp\u00e9rature relev\u00e9e 31,1\u00b0C",
+      "quantity": "1"
+    },
+    {
+      "name": "Incubateur IB-9602",
+      "specification": "Temp\u00e9rature 39\u00b0C, Vitesse 90 rpm, CO\u2082 8%, Humidit\u00e9 54%",
+      "quantity": "1"
+    },
+    {
+      "name": "ViCell Blu",
+      "specification": "Analyse cellules viables",
+      "quantity": "1"
+    },
+    {
+      "name": "Centrifugeuse",
+      "specification": "200g, 23\u00b0C",
+      "quantity": "1"
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Cellules P91 WCB 2o1119 N\u00b0S\u00e9quentiel 18",
+      "quantity": "1",
+      "unit": "tube",
+      "specification": "Int\u00e9grit\u00e9 OK"
+    },
+    {
+      "name": "Cellules P91 WCB 2o1119 N\u00b0S\u00e9quentiel 19",
+      "quantity": "1",
+      "unit": "tube",
+      "specification": "Int\u00e9grit\u00e9 OK"
+    },
+    {
+      "name": "Cellules P91 WCB 2o1119 N\u00b0S\u00e9quentiel 5",
+      "quantity": "1",
+      "unit": "tube",
+      "specification": "Int\u00e9grit\u00e9 OK"
+    },
+    {
+      "name": "Cellules 1GN 012 WCB 005",
+      "quantity": "1",
+      "unit": "tube",
+      "specification": "N\u00b0S\u00e9quentiel 3,44,321, Int\u00e9grit\u00e9 OK"
+    },
+    {
+      "name": "WKD412 WCB / WCB-063",
+      "quantity": "1",
+      "unit": "vial",
+      "specification": "P/N: 4000573, Batch: VZ4-12-21, Freeze Date: 07.5.2021, Storage: LN2 Vapor Phase, Valid: 321"
+    },
+    {
+      "name": "Echantillon tube 1 avant centrifugation",
+      "quantity": "0.5",
+      "unit": "mL",
+      "specification": "max 0,5mL"
+    },
+    {
+      "name": "Echantillon erlenmeyers (SF)",
+      "quantity": "0.5",
+      "unit": "mL",
+      "specification": "max 0,5mL"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Mat\u00e9riel: V\u00e9rifier que les dates de calibration des \u00e9quipements relev\u00e9es sur \u00ab Inoculum : V\u00e9rification des \u00e9quipements \u00bb du n\u00b0 de lot correspondant ne sont pas \u00e9chues. Mettre le milieu dans le bain marie, relever la temp\u00e9rature.",
+      "notes": "Temp\u00e9rature relev\u00e9e 31,1\u00b0C \u00e0 09h44"
+    },
+    {
+      "stepNumber": "2",
+      "description": "Cellules: Contr\u00f4ler l'int\u00e9grit\u00e9 des tubes. Si possible coller les \u00e9tiquettes dans les commentaires.",
+      "notes": "Tous les tubes marqu\u00e9s OK"
+    },
+    {
+      "stepNumber": "3",
+      "description": "D\u00e9cong\u00e9lation: Effectuer la d\u00e9cong\u00e9lation selon les \u00e9tapes d\u00e9crites dans le protocole. Dur\u00e9e entre la sortie du stock et d\u00e9cong\u00e9lation. Echantillon tube 1 avant centrifugation Volume 0.5 mL (max 0,5mL). Centrifuger 5 min, 200g, 23\u00b0C.",
+      "notes": "Temps d\u00e9cong\u00e9lation: Vial 19: 1'43 / 5'53; Vial 18: 2'46 / 6'43; Vial 5: 1'43 / 5'20; Vial 324: 2'59 / 8'55"
+    },
+    {
+      "stepNumber": "4",
+      "description": "Calculs: Concentration cible 0,5x10\u2076 C/mL. D\u00e9tailler les calculs et les volumes dans le tableau. Echantillonner le ou les erlenmeyers (SF) Volume 0,5 mL (max 0,5mL). Mettre le ou les erlenmeyers dans un incubateur.",
+      "notes": "Erlenmeyers mis en incubateur \u00e0 10h09. Shake flask 1-01-01: V1 = 30x0,49/0,5 = 49,4 mL; 1-01-01/3-01-01/4-01-01: V1 = 30x0,60/0,5 = 36 mL"
+    },
+    {
+      "stepNumber": "5",
+      "description": "Incubation: S'assurer que les valeurs de consigne soient atteintes. Incubateur IB-9602 Consigne Temp\u00e9rature 39\u00b0C, Vitesse 90 rpm, CO\u2082 8%, Humidit\u00e9 54%.",
+      "notes": "Erlens: 01.01.01, 02.01.01, 03.01.01, 04.01.01"
+    },
+    {
+      "stepNumber": "6",
+      "description": "Analyses ViCell Blu: Noter la dur\u00e9e de d\u00e9cong\u00e9lation pour tous les tubes et les calculs pour le volume final. R\u00e9sultats: Tube 1 CD 0,49, Viabilit\u00e9 96,5%, Diam\u00e8tre 15,89\u03bcm; Tube 2 CD 0,60, Viabilit\u00e9 96,3%, Diam\u00e8tre 15,28\u03bcm; 1-01-01 CD 0,46, Viabilit\u00e9 97,1%, Diam\u00e8tre 15,15\u03bcm; 1-01-01 CD 0,49, Viabilit\u00e9 96,6%, Diam\u00e8tre 15,12\u03bcm; 3-01-01 CD 0,50, Viabilit\u00e9 95,6%, Diam\u00e8tre 15,20\u03bcm; 4-01-01 CD 0,51, Viabilit\u00e9 97,1%, Diam\u00e8tre 15,34\u03bcm.",
+      "notes": "Reste + 0,4 mL au fond de la vial non utilis\u00e9"
+    }
+  ],
+  "safetyNotes": "Propri\u00e9t\u00e9 d'Incyte Biosciences Technical Operations S\u00e0rl \u2013 Reproduction interdite sans autorisation de l'Assurance Qualit\u00e9",
+  "references": [
+    "IC-YVE-MS-FO-015",
+    "IC-YVE-QA-TE-013 Revision 00",
+    "Inoculum : V\u00e9rification des \u00e9quipements"
+  ]
+}

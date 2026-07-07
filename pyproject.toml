@@ -1,0 +1,14 @@
+[project]
+name = "method-intelligence"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.116.0",
+    "fastapi>=0.139.0",
+    "pdfplumber>=0.11.10",
+    "pydantic>=2.13.4",
+    "pymupdf>=1.28.0",
+    "uvicorn>=0.50.2",
+]

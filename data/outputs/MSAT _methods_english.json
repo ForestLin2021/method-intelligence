@@ -1,0 +1,315 @@
+{
+  "documentTitle": "WCB Thawing, Sampling and Passage Method (Inoculum Preparation)",
+  "documentNumber": null,
+  "version": null,
+  "equipmentRequirements": [
+    {
+      "name": "BSC (Biological Safety Cabinet)",
+      "specification": "ID: BH-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "CO2 incubator",
+      "specification": "ID: IB-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "CO2 incubator",
+      "specification": "ID: IB-9602",
+      "quantity": "1"
+    },
+    {
+      "name": "Thermometer",
+      "specification": "ID: TH-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "Stopwatch / Timer",
+      "specification": null,
+      "quantity": "1"
+    },
+    {
+      "name": "Vi-CELL (cell counter ViCell Blu)",
+      "specification": "ID: CC-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "Centrifuge",
+      "specification": "ID: CU-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "Fridge / Refrigerator",
+      "specification": "ID: FE-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "Freezer / Cryopreservator",
+      "specification": "ID: BK-9601",
+      "quantity": "1"
+    },
+    {
+      "name": "Balance",
+      "specification": "ID: SC-9605",
+      "quantity": "1"
+    },
+    {
+      "name": "Water bath (double boiler)",
+      "specification": "Heated to 37\u00b0C",
+      "quantity": "1"
+    },
+    {
+      "name": "50mL tube",
+      "specification": "With 30 mL culture medium (tube 1)",
+      "quantity": "1"
+    },
+    {
+      "name": "125 mL Erlenmeyer flask (SF125)",
+      "specification": "Working volume N/A",
+      "quantity": "1"
+    },
+    {
+      "name": "500 mL Shake flask",
+      "specification": "Working volume 75-200mL",
+      "quantity": null
+    },
+    {
+      "name": "1L Shake flask",
+      "specification": "Working volume 150-400mL",
+      "quantity": null
+    },
+    {
+      "name": "Pipette",
+      "specification": "2mL sterile pipette",
+      "quantity": null
+    },
+    {
+      "name": "Pipette",
+      "specification": "5mL or 10mL sterile pipette",
+      "quantity": null
+    }
+  ],
+  "materialRequirements": [
+    {
+      "name": "Culture medium (WCB Medium)",
+      "quantity": "30",
+      "unit": "mL",
+      "specification": "In tube 1; heated to 37\u00b0C minimum 1 hour before thawing"
+    },
+    {
+      "name": "Culture medium",
+      "quantity": "5",
+      "unit": "mL",
+      "specification": "Approximately, to take up the pellet"
+    },
+    {
+      "name": "DMSO",
+      "quantity": null,
+      "unit": "%",
+      "specification": "WCB medium component"
+    },
+    {
+      "name": "Cells (WCB vial/ampoule)",
+      "quantity": null,
+      "unit": null,
+      "specification": "Cryopreserved cells from cryopreservator"
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": "1",
+      "description": "Before thawing: Heat the culture medium in the water bath to 37\u00b0C (minimum 1 hour before thawing).",
+      "notes": "Preparation step"
+    },
+    {
+      "stepNumber": "2",
+      "description": "Prepare under the BSC, the 50ml tube with 30 ml of culture medium (tube 1) and the necessary material.",
+      "notes": "Preparation step"
+    },
+    {
+      "stepNumber": "3",
+      "description": "Defrost (Operator No.1): Check the temperature of the water bath.",
+      "notes": "Thawing"
+    },
+    {
+      "stepNumber": "4",
+      "description": "Go look for the cells in the cryopreservator.",
+      "notes": "Start stopwatch 1"
+    },
+    {
+      "stepNumber": "5",
+      "description": "Partially insert the ampoule into the water bath, taking care to immerse only the lower part of the ampoule (not the stopper).",
+      "notes": "Start stopwatch 2"
+    },
+    {
+      "stepNumber": "6",
+      "description": "Gently shake the bulb of cells to promote thawing. Carefully observe the evolution of the content of the ampoule and shake until there are no more crystals (sign of end of thawing).",
+      "notes": "Stop stopwatch 2"
+    },
+    {
+      "stepNumber": "7",
+      "description": "Wipe and disinfect the ampoule thoroughly, immediately transfer it under the BSC.",
+      "notes": null
+    },
+    {
+      "stepNumber": "8",
+      "description": "After defrosting (Operator No.2): Aspirate the contents of the ampoule with a 2mL pipette (avoid touching the edge of the ampoule and aspirate air) and transfer it to the 50mL tube (tube1).",
+      "notes": "Stop stopwatch 1"
+    },
+    {
+      "stepNumber": "9",
+      "description": "Homogenize by going back and forth with a sterile 5mL or 10mL pipette.",
+      "notes": null
+    },
+    {
+      "stepNumber": "10",
+      "description": "Take a sample, max 0.5mL, to measure the cell concentration.",
+      "notes": null
+    },
+    {
+      "stepNumber": "11",
+      "description": "Centrifuge 200 g for 5 min.",
+      "notes": "During centrifugation calculate final culture volume: WVsf125 = Cell concentration tube 1 * Volume tube 1 / Target cell concentration SF125; Transfer Vf-10mL of medium into an Erlenmeyer flask 125"
+    },
+    {
+      "stepNumber": "12",
+      "description": "Remove the supernatant.",
+      "notes": null
+    },
+    {
+      "stepNumber": "13",
+      "description": "Take up the pellet with approximately 5 ml of culture medium.",
+      "notes": null
+    },
+    {
+      "stepNumber": "14",
+      "description": "Measure the volume of cell suspension and transfer it to a 125 Erlenmeyer (SF125).",
+      "notes": null
+    },
+    {
+      "stepNumber": "15",
+      "description": "Rinse the 50mL tube and transfer the cell suspension to the Erlen.",
+      "notes": null
+    },
+    {
+      "stepNumber": "16",
+      "description": "Homogenize by going back and forth with a sterile pipette of 5mL or 10mL.",
+      "notes": null
+    },
+    {
+      "stepNumber": "17",
+      "description": "Take a sample for measurement of the cell concentration max 0.5mL.",
+      "notes": null
+    },
+    {
+      "stepNumber": "18",
+      "description": "Identify the Erlen (Erlen number: 1-01-01, batch number and date / operator).",
+      "notes": null
+    },
+    {
+      "stepNumber": "19",
+      "description": "Place the Erlen in the incubator.",
+      "notes": null
+    },
+    {
+      "stepNumber": "20",
+      "description": "Sampling: Put the culture medium at 37\u00b0C approximately one hour before passage.",
+      "notes": "Annex 2 - Sampling and Passage (FORM3)"
+    },
+    {
+      "stepNumber": "21",
+      "description": "Gently homogenize the Erlen using circular movements.",
+      "notes": null
+    },
+    {
+      "stepNumber": "22",
+      "description": "Homogenize the cell suspension by going back and forth with a sterile 5mL or 10mL pipette.",
+      "notes": null
+    },
+    {
+      "stepNumber": "23",
+      "description": "Sample a maximum of 0.5 mL with a sterile pipette (2mL or 5mL) to measure the concentration and cell viability.",
+      "notes": null
+    },
+    {
+      "stepNumber": "24",
+      "description": "Put the Erlen back in the incubator.",
+      "notes": null
+    },
+    {
+      "stepNumber": "25",
+      "description": "Measure the concentration and cell viability.",
+      "notes": "Interface with cell counter ViCell Blu"
+    },
+    {
+      "stepNumber": "26",
+      "description": "Passage (Erlen N to Erlen N+1): Calculate the total volume of culture and volume of inoculum for the passage.",
+      "notes": null
+    },
+    {
+      "stepNumber": "27",
+      "description": "Transfer the appropriate volume of culture medium to the Erlen N+1.",
+      "notes": null
+    },
+    {
+      "stepNumber": "28",
+      "description": "Take out the Erlen N, to be diluted, from the incubator.",
+      "notes": null
+    },
+    {
+      "stepNumber": "29",
+      "description": "Gently homogenize the Erlen N using circular movements.",
+      "notes": null
+    },
+    {
+      "stepNumber": "30",
+      "description": "Homogenize the cell suspension by going back and forth with a sterile 5mL or 10mL pipette.",
+      "notes": null
+    },
+    {
+      "stepNumber": "31",
+      "description": "Transfer the appropriate volume of cell suspension from Erlen N to Erlen N+1.",
+      "notes": null
+    },
+    {
+      "stepNumber": "32",
+      "description": "Gently homogenize the Erlen N+1, using circular movements.",
+      "notes": null
+    },
+    {
+      "stepNumber": "33",
+      "description": "Homogenize the cell suspension by going back and forth with a sterile 5mL or 10mL pipette.",
+      "notes": null
+    },
+    {
+      "stepNumber": "34",
+      "description": "Sample a maximum of 0.5 mL with a sterile pipette (2mL or 5mL) to measure the concentration and cell viability.",
+      "notes": null
+    },
+    {
+      "stepNumber": "35",
+      "description": "Identify the Erlens according to the defined nomenclature.",
+      "notes": "Erlens identified as Z-0X-0Y where X = number of passages, Y = number of erlens, Z = condition tested"
+    },
+    {
+      "stepNumber": "36",
+      "description": "Store the erlens in the incubator.",
+      "notes": null
+    },
+    {
+      "stepNumber": "37",
+      "description": "Measure the concentration and cell viability.",
+      "notes": "Interface with cell counter ViCell Blu. Repeat steps for passage as many times as the number of erlens to sample and dilute."
+    }
+  ],
+  "safetyNotes": "Work must be performed under the BSC (Biological Safety Cabinet). Wipe and disinfect the ampoule thoroughly before transferring it under the BSC. Use sterile pipettes. Check the integrity of the tubes. Check that the equipment calibration dates noted on 'Inoculum: Equipment verification' of the corresponding batch number have not expired.",
+  "references": [
+    "FORM1 - Inoculum: Equipment verification / WCB thawing",
+    "FORM2 - Defrost/Thawing form",
+    "FORM3 - Sampling and Passage form",
+    "FORM4 - WCB Control",
+    "ANNEX 1 / APPENDIX 1: Decongelation (Thawing) Procedure",
+    "ANNEX 2 / APPENDIX 2: Sampling and Passage Procedure",
+    "Incyte Biosciences Technical Operations Srl - MSAT (CONFIDENTIAL)"
+  ]
+}

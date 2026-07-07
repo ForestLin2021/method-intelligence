@@ -21,7 +21,7 @@ class MaterialItem(BaseModel):
 
 
 class Step(BaseModel):
-    stepNumber: int
+    stepNumber: str  # str to support sub-steps like "3.1", "3.2"
     description: str
     notes: Optional[str] = None
 
